@@ -22,7 +22,9 @@ when prompted, enter the machines password.
 ## Step 2: Clone Mask R-CNN repo
 get the Mask R-CNN (forked from [matterport](https://github.com/matterport/Mask_RCNN) implementation) on the remote machine 
 
-`git clone https://github.com/BrainSegmentation/Mask_RCNN.git`
+```
+git clone https://github.com/BrainSegmentation/Mask_RCNN.git
+```
 
 
 ## Step 3: Manage Dependencies
