@@ -60,7 +60,7 @@ jupyter notebook --ip 0.0.0.0 --no-browser --NotebookApp.allow_remote_access=Tru
 ```
 copy the displayed IP address and access it from your local browser
 
-## Step 3
+## Step 3: Get going
 play around !
 but remember to turn off the paperspace machine in the web interface once you're finished!
 
