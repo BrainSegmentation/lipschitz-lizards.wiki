@@ -3,7 +3,7 @@
 We use [Paperspace](paperspace.com) as a provider of GPUs in the cloud.
 
 ## Step 0: Create Machine
-Create a new machine in the web-inteface (Core - Compute - Machines - New Machine)
+Create a new machine in the web inteface (Core - Compute - Machines - New Machine)
 choose:
  - OS: Linux Templates -> Ubuntu 18.04
  - Machine: Hourly -> P4000
@@ -36,7 +36,7 @@ sudo docker build -t brainsegmentation .
 # Usage
 
 ## Step 0: Connect
-again, `ssh` into your remote machine as before
+again, `ssh` into your remote machine as before (make sure you already started it in the web interface)
 
 ## Step 1: Docker
 run the docker image 
@@ -62,5 +62,6 @@ copy the displayed IP address and access it from your local browser
 
 ## Step 3
 play around !
+but remember to turn off the paperspace machine in the web interface once your finished!
 
 
