@@ -62,6 +62,6 @@ copy the displayed IP address and access it from your local browser
 
 ## Step 3
 play around !
-but remember to turn off the paperspace machine in the web interface once your finished!
+but remember to turn off the paperspace machine in the web interface once you're finished!
 
 
