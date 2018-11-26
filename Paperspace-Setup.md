@@ -1,0 +1,66 @@
+# Initial Setup
+
+We use [Paperspace](paperspace.com) as a provider of GPUs in the cloud.
+
+## Step 0: Create Machine
+Create a new machine in the web-inteface (Core - Compute - Machines - New Machine)
+choose:
+ - OS: Linux Templates -> Ubuntu 18.04
+ - Machine: Hourly -> P4000
+ - Storage: 50GB should be enough for basic tests, can be extended later
+ - you may turn off auto snapshot to save money
+ - turn on Public IP
+
+The machine might take a few hours for provision. Once it's ready, you'll receive an e-mail with the IP and the machines initial password.
+
+## Step 1: Connect to your Machine
+
+Connect to your machine via SSH to control it through a terminal 
+`ssh` 
+when prompted, enter the machines password.
+
+## Step 2: Clone Mask R-CNN repo
+get the Mask R-CNN (forked from [matterport](https://github.com/matterport/Mask_RCNN) implementation) on the remote machine 
+
+`git clone https://github.com/BrainSegmentation/Mask_RCNN.git`
+
+
+## Step 3: Manage Dependencies
+We provide a docker image based on [deepo](https://github.com/ufoym/deepo), which installs python 3, the most used deep learning libraries, jupyter, CUDA, opencv, imgaug and others. 
+
+change into the Mask_RCNN directory and build the image (its name will be brainsegmentation): 
+```
+sudo docker build -t brainsegmentation .
+```
+
+# Usage
+
+## Step 0: Connect
+again, `ssh` into your remote machine as before
+
+## Step 1: Docker
+run the docker image 
+```
+sudo nvidia-docker run -it -v ~/Documents:/Documents -p 8888:8888 brainsegmentation bash
+``` 
+you will now have 
+- a shell within the running container 
+- GPU access
+- access to the Document direcory
+- an open port on 8888 for jupyter 
+
+## Step 2: Jupyter
+Now we connect from your local machine/notebook to the 8888 port on the remote to establish a connection with jupyter. Open a new terminal locally and type 
+```
+ssh -N -L localhost:8888:localhost:8888 paperspace@184.105.118.22 
+```
+now to start the jupyter server, type on the remote terminal (within the Mask_RCNN dir)
+```
+jupyter notebook --ip 0.0.0.0 --no-browser --NotebookApp.allow_remote_access=True --allow-root
+```
+copy the displayed IP address and access it from your local browser
+
+## Step 3
+play around !
+
+
