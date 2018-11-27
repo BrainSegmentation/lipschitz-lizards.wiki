@@ -3,7 +3,7 @@
 We use [Paperspace](paperspace.com) as a provider of GPUs in the cloud.
 
 ## Step 0: Create Machine
-Create a new machine in the web inteface (Core - Compute - Machines - New Machine)
+Create a new machine in the web interface (Core - Compute - Machines - New Machine)
 choose:
  - OS: Linux Templates -> Ubuntu 18.04
  - Machine: Hourly -> P4000
