@@ -16,7 +16,9 @@ The machine might take a few hours for provision. Once it's ready, you'll receiv
 ## Step 1: Connect to your Machine
 
 Connect to your machine via SSH to control it through a terminal 
-`ssh` 
+```
+ssh paperspace@<your paperspace Public IP>           # e.g. ssh paperspace@184.123.456.78
+``` 
 when prompted, enter the machines password.
 
 ## Step 2: Clone Mask R-CNN repo
@@ -54,7 +56,7 @@ you will now have
 ## Step 2: Jupyter
 Now we connect from your local machine/notebook to the 8888 port on the remote to establish a connection with jupyter. Open a new terminal locally and type 
 ```
-ssh -N -L localhost:8888:localhost:8888 paperspace@184.105.118.22 
+ssh -N -L localhost:8888:localhost:8888 paperspace@184.XXX.XXX.XX (your paperspace Public IP) 
 ```
 now to start the jupyter server, type on the remote terminal (within the Mask_RCNN dir)
 ```
@@ -66,4 +68,6 @@ copy the displayed IP address and access it from your local browser
 play around !
 but remember to turn off the paperspace machine in the web interface once you're finished!
 
-
+Useful links: 
+https://github.com/reshamas/fastai_deeplearn_part1/blob/master/tools/paperspace.md 
+https://docs.docker.com/
