@@ -11,7 +11,7 @@ choose:
  - you may turn off auto snapshot to save money
  - turn on Public IP
 
-The machine might take between minutes and a few hours for provision. Once it's ready, you'll receive an e-mail with the IP and the machines initial password.
+The machine might take between minutes and a few hours for provisioning. Once it's ready, you'll receive an e-mail with the IP and the machines initial password.
 
 ## Step 1: Connect to your Machine
 
