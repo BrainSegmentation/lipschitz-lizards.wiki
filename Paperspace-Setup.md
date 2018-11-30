@@ -5,7 +5,7 @@ We use [Paperspace](paperspace.com) as a provider of GPUs in the cloud.
 ## Step 0: Create Machine
 Create a new machine in the web interface (Core - Compute - Machines - New Machine)
 choose:
- - OS: Linux Templates -> Ubuntu 18.04
+ - OS: Linux Templates -> Ubuntu 18.04 // EDIT: some issues.. better choose Public Templates -> ML-in-a-box ubuntu 18
  - Machine: Hourly -> P4000
  - Storage: 50GB should be enough for basic tests, can be extended later
  - you may turn off auto snapshot to save money
