@@ -32,7 +32,16 @@ git clone https://github.com/BrainSegmentation/Mask_RCNN.git
 ## Step 3: Manage Dependencies
 We provide a docker image based on [deepo](https://github.com/ufoym/deepo), which installs python 3, the most used deep learning libraries, jupyter, CUDA, opencv, imgaug and others. 
 
-Make sure you have docker and nvidia-docker installed. If it's the fresh Ubuntu installation, just [Get Docker CE for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-repository) and [Get NVIDIA Docker](https://chunml.github.io/ChunML.github.io/project/Installing-NVIDIA-Docker-On-Ubuntu-16.04/)
+Make sure you have docker and nvidia-docker installed. If it's the fresh Ubuntu installation, just [Get Docker CE for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-repository) and then get NVIDIA Docker:
+```
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
+  sudo apt-key add -
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
+  sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+sudo apt-get update
+sudo apt-get install -y nvidia-docker2
+```
 
 change into the Mask_RCNN directory and build the image (its name will be brainsegmentation): 
 ```
